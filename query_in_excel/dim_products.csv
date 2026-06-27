@@ -1,0 +1,6 @@
+product_id,product_name,category,sale_price,cost_price
+1,Coffee Premium 1kg,Coffee,12.0,8.0
+2,Coffee Classic 500g,Coffee,7.0,4.0
+3,Tea Green 100g,Tea,4.0,2.0
+4,Sugar 1kg,Food,1.2,0.7
+5,Milk 1L,Food,1.0,0.6
